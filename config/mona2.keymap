@@ -102,7 +102,7 @@
 &kp LCTRL  &kp LEFT_ALT  &kp LEFT_GUI  &mkp MB1  &lt 2 SPACE  &mt LEFT_SHIFT LANGUAGE_1    &kp BACKSPACE  &lt 3 ENTER                             &kp DELETE
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings = <&inc_dec_kp RIGHT_ARROW LEFT_ARROW>;
         };
 
         layer_1 {
